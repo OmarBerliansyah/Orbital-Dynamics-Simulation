@@ -1,0 +1,64 @@
+================================================================================
+2025 PN7 ORBITAL DYNAMICS ANALYSIS SUMMARY
+================================================================================
+
+ORBITAL ELEMENT STATISTICS
+--------------------------------------------------------------------------------
+Semi-major axis (AU):
+  Nominal mean: 1.267246
+  Clone mean:   0.981106 ± 0.408502
+  Range:        [-0.516071, 2.228833]
+
+Eccentricity:
+  Nominal mean: 0.241885
+  Clone mean:   1.999442 ± 4.745293
+  Range:        [0.000271, 46.024196]
+
+Inclination (degrees):
+  Nominal mean: 7.392
+  Clone mean:   11.143 ± 12.254
+
+
+NEA CLASSIFICATION TRANSITIONS
+--------------------------------------------------------------------------------
+Nominal transitions: 6116
+  -813940.00 yr:          Apollo →            Aten
+  -813900.00 yr:            Aten →          Apollo
+  -813180.00 yr:          Apollo →            Aten
+  -811720.00 yr:            Aten →          Apollo
+  -811700.00 yr:          Apollo →            Aten
+
+Transition Statistics (across clones):
+  Apollo → Aten:
+    Probability: 51470.0%
+    Mean time:   251568.97 yr
+  Aten → Apollo:
+    Probability: 51460.0%
+    Mean time:   252092.27 yr
+  Apollo → Amor:
+    Probability: 120200.0%
+    Mean time:   -106142.94 yr
+  Amor → Apollo:
+    Probability: 120200.0%
+    Mean time:   -106238.67 yr
+  Aten → Amor:
+    Probability: 10.0%
+    Mean time:   -962620.00 yr
+
+CO-ORBITAL PERIODS
+--------------------------------------------------------------------------------
+Nominal periods: 1515
+Statistics:
+  Mean duration:  66.04 yr
+  Std duration:   358.58 yr
+  Probability:    100.0%
+
+CLOSEST APPROACH TO EARTH
+--------------------------------------------------------------------------------
+Distance: 0.007402 AU
+Time:     421200.00 years
+
+TISSERAND PARAMETERS
+--------------------------------------------------------------------------------
+T_Earth:   2.939585
+T_Jupiter: 5.292427

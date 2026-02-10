@@ -1,0 +1,52 @@
+# Simulation Configuration - See docs/README.md Section 2 for detailed explanations
+
+SIMULATION_PARAMETERS:
+  integrator: "ias15"
+  epsilon: 1.0e-12                    # Integration tolerance (see README 2.2)
+  min_dt: 0.017214206                 # Minimum timestep (1 day in 2-pi year units)
+  t_forward: 6283185.307              # +1 Myr in 2-pi year units
+  t_backward: -6283185.307            # -1 Myr in 2-pi year units
+  pencatatan: 125.66370614            # Save interval (20 years)
+
+INITIAL_CONDITIONS:
+  epoch_jd: 2461000.5
+  epoch_calendar: "2025-Nov-21.0 TDB"
+  data_source: "JPL SBDB"
+  reference_frame: "heliocentric IAU76/J2000 ecliptic"
+
+ASTEROID_ELEMENTS:
+  name: "2025 PN7"
+  a: 1.000989691116769
+  e: 0.1079300622163035
+  inc: 1.975540282067409
+  Omega: 112.2503710513156
+  omega: 79.88819471004052
+  M: 217.2302462992091
+
+CLONE_PARAMETERS:
+  enabled: true
+  n_clones: 10
+  sigma_multiplier: 3.0               # 3-sigma = 99.7% coverage
+  
+  uncertainties:
+    a: 2.0383e-8
+    e: 1.4237e-7
+    inc: 2.7017e-6
+    Omega: 5.8742e-5
+    omega: 4.3527e-5
+    M: 4.5134e-5
+  
+  parallel: false
+  n_workers: 4
+
+ANALYSIS_PARAMETERS:
+  coorbital_threshold: 0.03           # ~3x Hill sphere (see README 2.6)
+  qs_libration_threshold: 120         # Namouni Domain I/III boundary
+  window_size_qs_detection: 500
+
+PLOTTING_PARAMETERS:
+  dpi: 300
+  figure_format: "png"
+  font_family: "serif"
+  font_size: 10
+
